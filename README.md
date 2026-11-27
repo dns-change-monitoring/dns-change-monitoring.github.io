@@ -23,3 +23,5 @@ Static GitHub Pages source; no framework or external fonts. The local comparison
 Publication metadata includes linked article, author, image and tool entities, visible FAQ markup, feed discovery, legacy keywords and llms.txt. It does not invent licensing, credentials, ratings or search outcomes. Existing preview pixels are unchanged. Original verification files must remain byte-exact.
 
 The publication update is maintained in pages/upgrade-github-publication.py in the campaign workspace. Do not rerun the obsolete initial generator over this release.
+
+The 27 November conversion/copy update is maintained in `pages/improve-github-conversion.py`. After it, run `node pages/github-seo-upgrade/structured-data-enrichment.mjs github pages/github-seo-upgrade` to refresh script hashes and derived metadata. Keep this resource standalone: do not restore claims that DNS Notify publishes or maintains it. The monitoring panels retain direct feature links and use the existing free referral route for trial entry.
