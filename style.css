@@ -7,3 +7,14 @@
 
 /* Article navigation */
 .article-toc{display:block;max-width:900px;padding:22px 0 26px;border-block:1px solid var(--line);margin:0 0 20px}.article-toc .eyebrow{margin:0 0 14px}.article-toc ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 36px;margin:0;padding-left:22px;font-size:14px;line-height:1.5}.article-toc li{margin:0;padding-left:3px}.article-toc a{text-decoration:underline}.event-example{max-width:850px;margin:24px 0}.event-example figcaption{font-size:14px;color:var(--muted);margin-bottom:10px}h4{font-size:17px;margin:24px 0 10px}@media(max-width:640px){.article-toc ol{grid-template-columns:1fr}}
+
+/* Local comparison workflow */
+[hidden]{display:none!important}
+button:disabled{opacity:.5;cursor:default}
+.saved-comparison{padding:16px 0;margin-bottom:20px;border-block:1px solid var(--line)}
+.saved-comparison p{font-size:14px;margin:0 0 10px;color:var(--muted)}
+.saved-comparison time{margin-left:8px}
+.saved-comparison>div,.comparison-report{display:flex;flex-wrap:wrap;gap:10px}
+.comparison-report{margin:14px 0 8px}
+.saved-comparison button,.comparison-report button{font-size:14px;padding:9px 12px}
+#comparison-status{margin-bottom:0}
