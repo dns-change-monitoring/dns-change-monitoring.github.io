@@ -272,7 +272,7 @@ export async function enrichSite(site, directory, manifestPath) {
     const sitemapFile = path.join(root, 'sitemap.xml');
     let sitemap = await readFile(sitemapFile, 'utf8');
     if (!sitemap.includes('<loc>' + rights.canonical + '</loc>')) sitemap = sitemap.replace('</urlset>', `<url><loc>${rights.canonical}</loc><lastmod>${modified}</lastmod></url></urlset>`);
-    sitemap = sitemap.replace(/<lastmod>[^<]+<\/lastmod>/g, '<lastmod>' + modified + '</lastmod>');
+    sitemap = sitemap.replace(/<lastmod>([^<]+)<\/lastmod>/g, (_, value) => '<lastmod>' + (Date.parse(value) > Date.parse(modified) ? value : modified) + '</lastmod>');
     await writeFile(sitemapFile, sitemap);
     const index = path.join(root, 'llms.txt');
     let text = await readFile(index, 'utf8');
