@@ -1,0 +1,180 @@
+[
+  {
+    "slug": "saas-customer-domain-dns-monitoring",
+    "title": "DNS change monitoring for SaaS customer domains",
+    "description": "Monitor SaaS customer-domain DNS after onboarding. Keep CNAME targets, validation records and certificate checks connected to the account and deployment owner.",
+    "intro": "Customer domains cross two teams: the customer edits DNS, while your platform serves the application. Keep a public record of the configuration both teams expect.",
+    "audience": "SaaS product, platform and customer support teams",
+    "keywords": [
+      "SaaS DNS monitoring",
+      "customer domain monitoring",
+      "CNAME change alerts"
+    ],
+    "steps": [
+      [
+        "Record the customer hostname",
+        "Keep the exact hostname, tenant, intended CNAME or address set, DNS contact and application owner in the onboarding record. Include custom login, help-centre and customer portal names that your service uses."
+      ],
+      [
+        "Verify the published configuration",
+        "Query the hostname and follow its CNAME chain. Compare the result with the target assigned to that customer. Check every active authoritative server before accepting the values as the monitoring baseline."
+      ],
+      [
+        "Keep validation records in scope",
+        "Record the verification TXT or CNAME names required by the platform and the certificate workflow. Keep records that the provider requires for future renewal; compare them before and after a DNS-provider move."
+      ],
+      [
+        "Connect an alert to the account",
+        "Route a changed or missing record to someone who can identify the tenant and contact its DNS administrator. Retain the old value, observed value, queried server and check time with the support case."
+      ],
+      [
+        "Verify the service after a repair",
+        "Confirm the intended DNS target, then connect to the customer hostname over HTTPS with its real SNI name. Check the certificate and the correct tenant response before accepting the repaired baseline."
+      ]
+    ],
+    "sections": [
+      [
+        "Separate the three states",
+        "A published CNAME, a platform ownership check and an active certificate are separate results. Keep all three in the onboarding record. A DNS alert identifies the record that changed; the platform and HTTPS checks establish whether the tenant still works."
+      ],
+      [
+        "Use the same checks during offboarding",
+        "Agree when the customer removes its DNS target and when your team removes the tenant hostname. Save the final public answers and the platform removal reference. This keeps a retired hostname out of future support investigations."
+      ]
+    ],
+    "rows": [
+      [
+        "Customer CNAME",
+        "Target assigned to this tenant"
+      ],
+      [
+        "Validation TXT or CNAME",
+        "Current platform or certificate requirement"
+      ],
+      [
+        "A and AAAA",
+        "Expected address set where addresses are used"
+      ],
+      [
+        "HTTPS",
+        "Customer hostname, trusted certificate and correct tenant"
+      ]
+    ],
+    "verify": "The hostname reaches the intended tenant, required validation records remain published and the public HTTPS connection validates.",
+    "product": "dns-change-monitoring",
+    "promotion": "DNS Notify monitors accepted DNS records independently of your application. Use its old-and-new change alerts to give support a clear starting point when a customer edits a hostname after onboarding.",
+    "related": [
+      [
+        "DNS change alert response runbook",
+        "/dns-change-alerts/"
+      ],
+      [
+        "Monitor customer-domain SSL certificates",
+        "https://ssl-monitoring.pages.dev/guides/saas-custom-domain-ssl-monitoring/"
+      ],
+      [
+        "Compare two DNS snapshots",
+        "/compare-dns-records/"
+      ]
+    ],
+    "refs": [
+      [
+        "Cloudflare: create custom hostnames",
+        "https://developers.cloudflare.com/cloudflare-for-platforms/cloudflare-for-saas/domain-support/create-custom-hostnames/"
+      ],
+      [
+        "Cloudflare: troubleshoot SaaS hostnames",
+        "https://developers.cloudflare.com/cloudflare-for-platforms/cloudflare-for-saas/reference/troubleshooting/"
+      ]
+    ]
+  },
+  {
+    "slug": "dns-monitoring-professional-services",
+    "title": "DNS monitoring for professional services firms",
+    "description": "A DNS change monitoring checklist for law firms, accountants, architects and consultancies. Cover business email, client portals, website records and supplier handovers.",
+    "intro": "Your website, client email and document portal may have different suppliers. Keep one accepted DNS record set and a named owner for each service.",
+    "audience": "Professional practices, consultancies and internal IT teams",
+    "keywords": [
+      "DNS monitoring for professional services",
+      "business DNS change alerts",
+      "client portal DNS monitoring"
+    ],
+    "steps": [
+      [
+        "Map the business services",
+        "List the main website, www, client portal, document exchange, booking system and email domains. Match each hostname to the supplier and the person who approves changes."
+      ],
+      [
+        "Capture the current records",
+        "Save A, AAAA and CNAME values for the web services, plus MX, SPF, DKIM and DMARC for mail. Include the signing selectors used by invoicing, CRM and other systems that send as the firm."
+      ],
+      [
+        "Agree the change before the edit",
+        "For a website-only move, identify the web records to replace and the mail records to retain. For a nameserver move, compare the complete destination zone with the existing provider\u2019s export."
+      ],
+      [
+        "Test the client-facing route",
+        "Open the website and portal over HTTPS. Send an external message into the firm, send a new message out, submit a website form and check a test invoice notification. Save the results with the change record."
+      ],
+      [
+        "Retain the accepted state",
+        "Once the tests pass, accept the intended DNS values and record who owns each service. Investigate later differences against that baseline and the supplier\u2019s change reference."
+      ]
+    ],
+    "sections": [
+      [
+        "A supplier handover needs more than an account",
+        "Keep the registrar, active nameservers, DNS administrator, service inventory and latest export together. Record which supplier can edit which part. A new website agency should be able to identify the existing mail route before changing the zone."
+      ],
+      [
+        "Make an alert useful to the practice",
+        "Include the affected hostname, its service, both DNS values and a response owner. Route a client-portal change to the portal owner and a mail-route change to the email administrator. Keep technical evidence with the ticket."
+      ]
+    ],
+    "rows": [
+      [
+        "Website and client portal",
+        "A, AAAA and CNAME"
+      ],
+      [
+        "Incoming business email",
+        "MX targets and priorities"
+      ],
+      [
+        "Invoices and CRM mail",
+        "SPF, DKIM selectors and DMARC"
+      ],
+      [
+        "Zone ownership",
+        "Nameserver delegation and registrar"
+      ]
+    ],
+    "verify": "The agreed records are published, client-facing service tests pass and every monitored name has a response owner.",
+    "product": "dns-change-monitoring",
+    "promotion": "DNS Notify gives the firm an independent view of DNS changes across suppliers. Keep accepted values and receive an alert with the previous and new record when a later edit changes the setup.",
+    "related": [
+      [
+        "Check professional-services email DNS",
+        "https://emaildns.gitlab.io/guides/professional-services-email-dns/"
+      ],
+      [
+        "How to monitor DNS changes",
+        "/how-to-monitor-dns-changes/"
+      ],
+      [
+        "DNS comparison and supplier handover",
+        "https://dnscompare.pages.dev/client-dns-handover/"
+      ]
+    ],
+    "refs": [
+      [
+        "Cloudflare: export and import a DNS zone",
+        "https://developers.cloudflare.com/dns/manage-dns-records/how-to/import-and-export/"
+      ],
+      [
+        "Microsoft: email authentication",
+        "https://learn.microsoft.com/en-us/defender-office-365/email-authentication-about"
+      ]
+    ]
+  }
+]

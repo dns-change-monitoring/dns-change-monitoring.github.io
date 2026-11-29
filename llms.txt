@@ -19,3 +19,7 @@
 - [DNS Notify DNS change monitoring](https://dnsnotify.com/dns-change-monitoring/): Monitored public record changes and email alerts with previous and new values.
 
 - [Image rights and permissions](https://dns-change-monitoring.github.io/image-rights/): Original artwork by Mira John; request written permission for reuse.
+
+## Organisation guides
+- [DNS change monitoring for SaaS customer domains](https://dns-change-monitoring.github.io/saas-customer-domain-dns-monitoring/): Monitor SaaS customer-domain DNS after onboarding. Keep CNAME targets, validation records and certificate checks connected to the account and deployment owner.
+- [DNS monitoring for professional services firms](https://dns-change-monitoring.github.io/dns-monitoring-professional-services/): A DNS change monitoring checklist for law firms, accountants, architects and consultancies. Cover business email, client portals, website records and supplier handovers.

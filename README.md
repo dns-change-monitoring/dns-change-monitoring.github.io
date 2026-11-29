@@ -27,3 +27,5 @@ The publication update is maintained in pages/upgrade-github-publication.py in t
 The 27 November conversion/copy update is maintained in `pages/improve-github-conversion.py`. After it, run `node pages/github-seo-upgrade/structured-data-enrichment.mjs github pages/github-seo-upgrade` to refresh script hashes and derived metadata. Keep this resource standalone: do not restore claims that DNS Notify publishes or maintains it. The monitoring panels retain direct feature links and use the existing free referral route for trial entry.
 
 The focused 27 November structure update is maintained in `pages/improve-supporting-structure.py`. It preserves old fragment IDs, aligns the six runbook steps and their HowTo markup, and adds the linked DNS change-log example. Run the metadata enrichment helper afterwards.
+
+Organisation guides are retained in `organisation-guides.json`; run `pages/extend-github-organisation-guides.py` from the workspace, then the structured-data enrichment helper. Keep the working comparison tool intact.
