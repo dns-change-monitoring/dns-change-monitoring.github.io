@@ -31,6 +31,23 @@ const ordered = value => Array.isArray(value) ? value.map(ordered) : value && ty
 const serialize = data => JSON.stringify(ordered(data)).replaceAll('<', '\\u003c');
 const pageTypes = new Set(['WebPage', 'CollectionPage', 'ProfilePage', 'FAQPage']);
 
+// Update only this site's entries; cross-site dates belong to their publishers.
+export function refreshOwnedSitemap(xml, origin, rightsUrl, updated) {
+  const root = xml.match(/<((?:[\w.-]+:)?)urlset\b[^>]*>/);
+  if (!root || !Number.isFinite(Date.parse(updated))) throw new Error('Invalid sitemap metadata');
+  const prefix = root[1];
+  let hasRights = false;
+  let result = xml.replace(/<(?:[\w.-]+:)?url\b[^>]*>[\s\S]*?<\/(?:[\w.-]+:)?url>/g, entry => {
+    const loc = entry.match(/<(?:[\w.-]+:)?loc>([^<]+)<\/(?:[\w.-]+:)?loc>/)?.[1];
+    if (!loc || new URL(loc.replaceAll('&amp;', '&')).origin !== origin) return entry;
+    if (loc === rightsUrl) hasRights = true;
+    return entry.replace(/(<(?:[\w.-]+:)?lastmod>)([^<]+)(<\/(?:[\w.-]+:)?lastmod>)/g,
+      (_, start, value, end) => start + (Date.parse(value) > Date.parse(updated) ? value : updated) + end);
+  });
+  if (!hasRights) result = result.replace(`</${prefix}urlset>`, `<${prefix}url><${prefix}loc>${rightsUrl}</${prefix}loc><${prefix}lastmod>${updated}</${prefix}lastmod></${prefix}url></${prefix}urlset>`);
+  return result;
+}
+
 function xmp(url, license, permission) {
   return `<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="${esc(url)}" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/" xmlns:plus="http://ns.useplus.org/ldf/xmp/1.0/"><dc:creator><rdf:Seq><rdf:li>${owner}</rdf:li></rdf:Seq></dc:creator><dc:rights><rdf:Alt><rdf:li xml:lang="x-default">${notice}</rdf:li></rdf:Alt></dc:rights><dc:description><rdf:Alt><rdf:li xml:lang="x-default">Image permissions: ${esc(license)}</rdf:li></rdf:Alt></dc:description><xmp:MetadataDate>${modified}</xmp:MetadataDate><xmpRights:Marked>True</xmpRights:Marked><xmpRights:WebStatement>${esc(license)}</xmpRights:WebStatement><xmpRights:UsageTerms><rdf:Alt><rdf:li xml:lang="x-default">Permission required for reuse. Contact ${owner}.</rdf:li></rdf:Alt></xmpRights:UsageTerms><plus:Licensor><rdf:Seq><rdf:li rdf:parseType="Resource"><plus:LicensorName>${owner}</plus:LicensorName><plus:LicensorURL>${esc(permission)}</plus:LicensorURL></rdf:li></rdf:Seq></plus:Licensor></rdf:Description></rdf:RDF></x:xmpmeta>`;
 }
@@ -271,9 +288,13 @@ export async function enrichSite(site, directory, manifestPath) {
   if (site !== 'alias') {
     const sitemapFile = path.join(root, 'sitemap.xml');
     let sitemap = await readFile(sitemapFile, 'utf8');
-    if (!sitemap.includes('<loc>' + rights.canonical + '</loc>')) sitemap = sitemap.replace('</urlset>', `<url><loc>${rights.canonical}</loc><lastmod>${modified}</lastmod></url></urlset>`);
-    sitemap = sitemap.replace(/<lastmod>([^<]+)<\/lastmod>/g, (_, value) => '<lastmod>' + (Date.parse(value) > Date.parse(modified) ? value : modified) + '</lastmod>');
+    sitemap = refreshOwnedSitemap(sitemap, config.origin, rights.canonical, modified);
     await writeFile(sitemapFile, sitemap);
+    const localSitemap = path.join(root, 'sitemap-local.xml');
+    try {
+      const local = await readFile(localSitemap, 'utf8');
+      await persist(localSitemap, refreshOwnedSitemap(local, config.origin, rights.canonical, modified), compressed);
+    } catch (error) { if (error.code !== 'ENOENT') throw error; }
     const index = path.join(root, 'llms.txt');
     let text = await readFile(index, 'utf8');
     if (!text.includes(rights.canonical)) await persist(index, text + `\n- [Image rights and permissions](${rights.canonical}): Original artwork by Mira John; request written permission for reuse.\n`, compressed);

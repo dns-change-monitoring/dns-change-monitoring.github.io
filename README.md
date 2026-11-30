@@ -29,3 +29,5 @@ The 27 November conversion/copy update is maintained in `pages/improve-github-co
 The focused 27 November structure update is maintained in `pages/improve-supporting-structure.py`. It preserves old fragment IDs, aligns the six runbook steps and their HowTo markup, and adds the linked DNS change-log example. Run the metadata enrichment helper afterwards.
 
 Organisation guides are retained in `organisation-guides.json`; run `pages/extend-github-organisation-guides.py` from the workspace, then the structured-data enrichment helper. Keep the working comparison tool intact.
+
+After content changes and metadata enrichment, run `node pages/sitemap-network.mjs https://dns-change-monitoring.github.io pages/github-seo-upgrade`. Publish `sitemap.xml`, `sitemap-local.xml` and `robots.txt` together. The primary file contains all verified canonical pages; the local file preserves this site’s pages and image references.
