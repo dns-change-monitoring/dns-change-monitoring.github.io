@@ -1,54 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://dnsnotify.com/</loc></url>
-  <url><loc>https://dnsnotify.com/domain-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/dns-change-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/email-dns-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/mx-record-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/nameserver-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/ssl-certificate-expiry-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/domain-expiry-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/domain-registration-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/dns-scanner/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/dns-lookup/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/mx-lookup/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/ssl-certificate-checker/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/domain-expiry-checker/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://dnsnotify.com/a-record-lookup/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://dnsnotify.com/aaaa-record-lookup/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/txt-record-lookup/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/cname-lookup/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/ns-lookup/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/caa-record-lookup/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/soa-record-lookup/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/srv-record-lookup/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/methodology/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://dnsnotify.com/about/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/caa-record-lookup/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/cname-lookup/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/dns-change-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/dns-lookup/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/dns-scanner/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/domain-expiry-checker/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/domain-expiry-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/domain-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/domain-registration-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/email-dns-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://dnsnotify.com/guides/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/guides/how-to-monitor-dns-changes/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/guides/monitor-dns-records-for-unauthorized-changes/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://dnsnotify.com/guides/authoritative-dns-vs-recursive-dns/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://dnsnotify.com/guides/dns-monitoring-vs-uptime-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/guides/which-dns-records-should-you-monitor/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://dnsnotify.com/guides/dns-propagation-vs-dns-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/guides/how-to-monitor-ssl-certificate-expiry/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/guides/ssl-certificate-validity-is-getting-shorter/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/guides/renewed-certificate-old-one-still-served/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/guides/rdap-vs-whois/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/guides/how-to-monitor-dns-changes/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://dnsnotify.com/guides/how-to-monitor-domain-expiry/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/guides/how-to-monitor-ssl-certificate-expiry/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/guides/monitor-dns-records-for-unauthorized-changes/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://dnsnotify.com/guides/nameserver-change-vs-dns-record-change/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://dnsnotify.com/p/terms</loc></url>
-  <url><loc>https://dnsnotify.com/p/privacy</loc></url>
+  <url><loc>https://dnsnotify.com/guides/rdap-vs-whois/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/guides/renewed-certificate-old-one-still-served/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/guides/ssl-certificate-validity-is-getting-shorter/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/guides/which-dns-records-should-you-monitor/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/methodology/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/mx-lookup/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/mx-record-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/nameserver-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/ns-lookup/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://dnsnotify.com/p/contact</loc></url>
-  <url><loc>https://dns-change-monitoring.github.io/</loc><lastmod>2026-12-01T13:08:00Z</lastmod></url>
-  <url><loc>https://dns-change-monitoring.github.io/how-to-monitor-dns-changes/</loc><lastmod>2026-12-01T13:08:00Z</lastmod></url>
-  <url><loc>https://dns-change-monitoring.github.io/dns-change-alerts/</loc><lastmod>2026-12-01T13:08:00Z</lastmod></url>
-  <url><loc>https://dns-change-monitoring.github.io/compare-dns-records/</loc><lastmod>2026-12-01T13:08:00Z</lastmod></url>
-  <url><loc>https://dns-change-monitoring.github.io/dns-monitoring-false-positives/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://dnsnotify.com/p/privacy</loc></url>
+  <url><loc>https://dnsnotify.com/p/terms</loc></url>
+  <url><loc>https://dnsnotify.com/soa-record-lookup/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/srv-record-lookup/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/ssl-certificate-checker/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/ssl-certificate-expiry-monitoring/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dnsnotify.com/txt-record-lookup/</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://dns-change-monitoring.github.io/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
   <url><loc>https://dns-change-monitoring.github.io/authors/mira-john/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
+  <url><loc>https://dns-change-monitoring.github.io/compare-dns-records/</loc><lastmod>2026-11-30T09:33:00Z</lastmod></url>
+  <url><loc>https://dns-change-monitoring.github.io/dns-change-alerts/</loc><lastmod>2026-11-27T11:46:13Z</lastmod></url>
+  <url><loc>https://dns-change-monitoring.github.io/dns-monitoring-false-positives/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://dns-change-monitoring.github.io/dns-monitoring-professional-services/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
+  <url><loc>https://dns-change-monitoring.github.io/how-to-monitor-dns-changes/</loc><lastmod>2026-11-27T11:46:13Z</lastmod></url>
   <url><loc>https://dns-change-monitoring.github.io/image-rights/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
   <url><loc>https://dns-change-monitoring.github.io/saas-customer-domain-dns-monitoring/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
-  <url><loc>https://dns-change-monitoring.github.io/dns-monitoring-professional-services/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
   <url><loc>https://ssl-monitoring.pages.dev/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
   <url><loc>https://ssl-monitoring.pages.dev/authors/mira-john/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
   <url><loc>https://ssl-monitoring.pages.dev/errors/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
@@ -99,133 +99,156 @@
   <url><loc>https://ssl-monitoring.pages.dev/guides/ssl-fails-in-some-countries/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://ssl-monitoring.pages.dev/guides/tls-handshake-protocol-cipher-failures/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://ssl-monitoring.pages.dev/guides/unexpired-certificate-revocation-policy/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://ssl-monitoring.pages.dev/image-rights/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
   <url><loc>https://ssl-monitoring.pages.dev/references/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
   <url><loc>https://ssl-monitoring.pages.dev/tools/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
   <url><loc>https://ssl-monitoring.pages.dev/tools/expiry-response-budget/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://ssl-monitoring.pages.dev/tools/ssl-diagnostics/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://ssl-monitoring.pages.dev/image-rights/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
   <url><loc>https://domain-expiry.pages.dev/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/authors/mira-john/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
   <url><loc>https://domain-expiry.pages.dev/domain-checker/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://domain-expiry.pages.dev/guides/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/multi-brand-domain-renewals/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/charity-domain-renewal-handover/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/domain-age-checker/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/check-domain-expiry/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/check-domain-expiry-rdap/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/co-uk-domain-expiry/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/domain-expiry-vs-renewal-date/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/what-happens-when-a-domain-expires/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/domain-status-codes/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/domain-auto-renew-failed/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/find-domain-registrar/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/domain-expiry-after-renewal/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/rdap-vs-whois/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/domain-expiry-monitoring/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/domain-expiry-vs-ssl-expiry/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/renew-domain-before-transfer/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/domain-portfolio-renewal-checklist/</loc><lastmod>2026-11-29T18:20:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/auto-renew-period/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://domain-expiry.pages.dev/guides/campaign-domain-renewal-checklist/</loc><lastmod>2026-11-29T18:20:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/charity-domain-renewal-handover/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/check-domain-expiry-rdap/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/check-domain-expiry/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/co-uk-domain-expiry/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/domain-age-checker/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/domain-auto-renew-failed/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/domain-expiry-after-renewal/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/domain-expiry-monitoring/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/domain-expiry-vs-renewal-date/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/domain-expiry-vs-ssl-expiry/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/domain-on-hold/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/domain-portfolio-renewal-checklist/</loc><lastmod>2026-11-29T18:20:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/domain-status-codes/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/find-domain-registrar/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/multi-brand-domain-renewals/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/pending-transfer/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/rdap-vs-whois/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/redemption-pending-delete/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/renew-domain-before-transfer/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/renew-prohibited/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://domain-expiry.pages.dev/guides/set-domain-renewal-reminders/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/why-expired-domain-still-works/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://domain-expiry.pages.dev/guides/transfer-prohibited/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://domain-expiry.pages.dev/guides/update-delete-prohibited/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/domain-on-hold/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/auto-renew-period/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/redemption-pending-delete/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/renew-prohibited/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/guides/pending-transfer/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/what-happens-when-a-domain-expires/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/guides/why-expired-domain-still-works/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://domain-expiry.pages.dev/how-it-works/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://domain-expiry.pages.dev/image-rights/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
   <url><loc>https://domain-expiry.pages.dev/privacy/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
   <url><loc>https://domain-expiry.pages.dev/sources/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/authors/mira-john/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
-  <url><loc>https://domain-expiry.pages.dev/image-rights/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/school-website-dns-migration/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/authors/mira-john/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/client-dns-handover/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/cloudflare-error-1001/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/cloudflare-error-1016/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
   <url><loc>https://dnscompare.pages.dev/company-merger-dns-handover/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/dkim-after-dns-migration/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/dns-comparison-examples/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
   <url><loc>https://dnscompare.pages.dev/dns-migration-checklist/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/dns-probe-finished-nxdomain/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/dns-propagation-check/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/dns-query-refused/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/editorial-standards/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/email-stopped-working-after-dns-change/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/err-connection-refused/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/err-connection-timed-out/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/err-name-not-resolved/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/guides/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/image-rights/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/methodology/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
   <url><loc>https://dnscompare.pages.dev/move-website-keep-email/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
   <url><loc>https://dnscompare.pages.dev/nameserver-migration-checklist/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/email-stopped-working-after-dns-change/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/dns-propagation-check/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/website-still-shows-old-server/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/servfail-after-nameserver-change/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/dkim-after-dns-migration/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/client-dns-handover/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/dns-comparison-examples/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/dns-probe-finished-nxdomain/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/guides/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/methodology/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/authors/mira-john/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/editorial-standards/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
   <url><loc>https://dnscompare.pages.dev/privacy/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://dnscompare.pages.dev/image-rights/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/</loc><lastmod>2026-11-30T14:47:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/mx-record-monitoring/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/school-website-dns-migration/</loc><lastmod>2026-11-29T19:00:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/servfail-after-nameserver-change/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/website-and-email-stopped-working/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://dnscompare.pages.dev/website-still-shows-old-server/</loc><lastmod>2026-11-26T10:50:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/amazon-ses-dns/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/amazon-ses-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/amazon-ses-dns/mail-from/</loc><lastmod>2026-12-01T13:08:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/authors/mira-john/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/cpanel-email-dns/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/cpanel-email-dns/address/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/cpanel-email-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/cpanel-email-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/cpanel-email-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/dkim-checker/</loc><lastmod>2026-12-01T13:08:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/dmarc-checker/</loc><lastmod>2026-12-01T13:08:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/email-delivery-errors/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/email-dns-monitoring/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/nameserver-monitoring/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/missing-mx-record/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/email-dns-troubleshooting/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/email-provider-dns/</loc><lastmod>2026-11-30T14:47:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/microsoft-365-dns/</loc><lastmod>2026-11-30T09:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/google-workspace-dns/</loc><lastmod>2026-11-30T09:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/cpanel-email-dns/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/zoho-mail-dns/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/proton-mail-dns/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/exchange-451-4-4-0-dns-query-failed/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/gmail-550-5-7-26-dmarc-policy/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/gmail-550-5-7-26-spf-hard-fail/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/gmail-550-5-7-26/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/microsoft-365-5-7-324-dnssec-invalid/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/microsoft-365-550-4-4-7/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/microsoft-365-550-5-1-10/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/microsoft-365-550-5-4-1-access-denied/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/microsoft-365-550-5-4-1-relay-access-denied/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/microsoft-365-550-5-7-1-unable-to-relay/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/microsoft-365-550-5-7-23/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/microsoft-365-550-5-7-509/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/microsoft-365-550-5-7-64/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/microsoft-365-554-5-4-14/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/outlook-550-5-7-515/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/spf-permerror-multiple-spf-records/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/errors/spf-permerror-too-many-dns-lookups/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/fastmail-dns/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/icloud-mail-dns/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/amazon-ses-dns/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/</loc><lastmod>2026-11-30T14:47:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/spf/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/dkim/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/dmarc/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/zone/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/sts/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/tlsrpt/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/bimi/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/microsoft-365-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/microsoft-365-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/microsoft-365-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/microsoft-365-dns/autodiscover/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/google-workspace-dns/dkim/</loc><lastmod>2026-11-30T09:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/google-workspace-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/google-workspace-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/cpanel-email-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/cpanel-email-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/cpanel-email-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/cpanel-email-dns/address/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/zoho-mail-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/zoho-mail-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/zoho-mail-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/proton-mail-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/proton-mail-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/proton-mail-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/fastmail-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/fastmail-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/fastmail-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/icloud-mail-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/icloud-mail-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/icloud-mail-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/icloud-mail-dns/ownership/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/amazon-ses-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/amazon-ses-dns/mail-from/</loc><lastmod>2026-11-30T09:33:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/fastmail-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/google-workspace-dns/</loc><lastmod>2026-11-30T09:33:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/google-workspace-dns/dkim/</loc><lastmod>2026-11-30T09:33:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/google-workspace-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/google-workspace-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/bimi/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/charity-membership-email-authentication/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/dkim/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/dmarc/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/guides/email-dns-checklist-for-agencies/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/shopify-email-authentication/</loc><lastmod>2026-11-29T10:46:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/mailchimp-domain-authentication/</loc><lastmod>2026-11-29T10:46:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/guides/hubspot-email-authentication/</loc><lastmod>2026-11-29T10:46:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/guides/independent-email-dns-monitoring/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/charity-membership-email-authentication/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/mailchimp-domain-authentication/</loc><lastmod>2026-11-29T10:46:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/guides/professional-services-email-dns/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/sendgrid-dns/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/spf-checker/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/dkim-checker/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/dmarc-checker/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/errors/gmail-550-5-7-26/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/errors/outlook-550-5-7-515/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/klaviyo-dns/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/shopify-email-authentication/</loc><lastmod>2026-11-29T10:46:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/spf/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/sts/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/tlsrpt/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/woocommerce-order-emails-not-sending/</loc><lastmod>2026-12-01T13:08:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/guides/wordpress-email-not-sending/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/guides/woocommerce-order-emails-not-sending/</loc><lastmod>2026-11-30T16:33:00Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/authors/mira-john/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
-  <url><loc>https://emaildns.gitlab.io/questions/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/guides/zone/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/icloud-mail-dns/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/icloud-mail-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/icloud-mail-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/icloud-mail-dns/ownership/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/icloud-mail-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
   <url><loc>https://emaildns.gitlab.io/image-rights/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/klaviyo-dns/</loc><lastmod>2026-12-01T13:08:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/microsoft-365-dns/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/microsoft-365-dns/autodiscover/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/microsoft-365-dns/dkim/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/microsoft-365-dns/mx/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/microsoft-365-dns/spf/</loc><lastmod>2026-12-03T00:00:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/missing-mx-record/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/mx-record-monitoring/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/nameserver-monitoring/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/proton-mail-dns/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/proton-mail-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/proton-mail-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/proton-mail-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/questions/</loc><lastmod>2026-11-16T09:33:55Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/sendgrid-dns/</loc><lastmod>2026-12-01T13:08:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/spf-checker/</loc><lastmod>2026-12-01T13:08:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/zoho-mail-dns/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/zoho-mail-dns/dkim/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/zoho-mail-dns/mx/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
+  <url><loc>https://emaildns.gitlab.io/zoho-mail-dns/spf/</loc><lastmod>2026-11-27T10:34:00Z</lastmod></url>
 </urlset>
